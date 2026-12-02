@@ -5,7 +5,7 @@ int main(){
     char ch;
     cout<<"enter a character gourav marked";
     cin>> ch;
-    cout<< "your character is "<<ch <<endl;
+    cout<< "your character is is too good "<<ch <<endl;
    
     if ( ch >='a' && ch <='z' ){
         cout<<"your character "<< ch<<" is a lowercase letter "<<endl;
