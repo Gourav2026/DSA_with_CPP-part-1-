@@ -3,7 +3,7 @@ using namespace std;
   
 int main(){
     char ch;
-    cout<<"enter a character ";
+    cout<<"enter a character gourav ";
     cin>> ch;
     cout<< "your character is "<<ch <<endl;
    
